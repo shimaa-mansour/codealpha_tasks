@@ -1,2 +1,2 @@
--e deep-translator
+deep-translator
 flask
