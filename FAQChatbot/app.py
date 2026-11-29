@@ -10,7 +10,7 @@ PAGE = """
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Internship Assistant</title>
+<title>Tech Assistant</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#e8f0ff;height:100vh;overflow:hidden;
@@ -40,17 +40,17 @@ PAGE = """
 <body><main>
   <header>
     <div class="tag">CODEALPHA AI INTERNSHIP &middot; TASK 2</div>
-    <h1>INTERNSHIP <b>ASSISTANT</b></h1>
-    <p>Ask a question about the CodeAlpha internship and get an instant answer.</p>
+    <h1>TECH <b>ASSISTANT</b></h1>
+    <p>Ask a question about AI and tech and get an instant answer.</p>
   </header>
   <section class="card">
-    <div id="chat"><div class="msg bot">Hi! Ask me anything about the internship.</div></div>
+    <div id="chat"><div class="msg bot">Hi! Ask me about AI and tech.</div></div>
     <div id="chips">
-      <button type="button">What is CodeAlpha?</button>
-      <button type="button">How long is the internship?</button>
-      <button type="button">Do I get a certificate after the internship?</button>
-      <button type="button">How do I submit my tasks?</button>
-      <button type="button">What is the submission deadline?</button>
+      <button type="button">What is Machine Learning?</button>
+      <button type="button">What is Deep Learning?</button>
+      <button type="button">What is overfitting?</button>
+      <button type="button">What is cosine similarity?</button>
+      <button type="button">What is Physical AI?</button>
     </div>
     <form id="f"><input id="q" placeholder="Type your question..." autocomplete="off"><button>Send</button></form>
   </section>
